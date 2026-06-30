@@ -1,0 +1,35 @@
+[
+  {
+    "file": "vendor/vendor.cpp",
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "vendor/vendor.cpp",
+      "-o",
+      "build/vendor/vendor.o",
+      "-Ivendor",
+      "-Ivendor/volk",
+      "-Ivendor/vma"
+    ],
+    "directory": "/home/sephixum/Documents/c/glint",
+    "output": "build/vendor/vendor.o"
+  },
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "src/main.c",
+      "-o",
+      "build/game",
+      "-std=gnu23",
+      "-g",
+      "-Isrc",
+      "-Ivendor",
+      "-Ivendor/volk",
+      "-Ivendor/vma",
+      "-Ivendor/yalog"
+    ],
+    "directory": "/home/sephixum/Documents/c/glint",
+    "output": "build/game"
+  }
+]
